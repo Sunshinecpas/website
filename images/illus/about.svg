@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" role="img" aria-label="事務所檔案櫃與分類卷宗">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#3A2F20" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="560" height="440" rx="18" fill="#EFE8DA"/>
+  <!-- window light -->
+  <path d="M360 0 H470 L560 180 V300 Z" fill="#F7F1E4"/>
+  <!-- shelf -->
+  <rect x="48" y="96" width="400" height="12" rx="3" fill="#23292F"/>
+  <rect x="48" y="236" width="400" height="12" rx="3" fill="#23292F"/>
+  <rect x="48" y="376" width="464" height="14" rx="3" fill="#23292F"/>
+  <g filter="url(#sh)">
+    <rect x="64" y="126" width="48" height="110" rx="4" fill="#23292F"/>
+    <rect x="116" y="126" width="48" height="110" rx="4" fill="#E60012"/>
+    <rect x="168" y="126" width="48" height="110" rx="4" fill="#5A636B"/>
+    <rect x="220" y="126" width="48" height="110" rx="4" fill="#FFFEFB"/>
+    <rect x="272" y="126" width="48" height="110" rx="4" fill="#23292F"/>
+    <rect x="324" y="134" width="48" height="102" rx="4" fill="#C9BFAE" transform="rotate(8 348 236)"/>
+  </g>
+  <g fill="#FFFEFB">
+    <rect x="72" y="150" width="32" height="44" rx="3"/><rect x="124" y="150" width="32" height="44" rx="3"/>
+    <rect x="176" y="150" width="32" height="44" rx="3"/><rect x="228" y="150" width="32" height="44" rx="3" fill="#EFE8DA"/>
+    <rect x="280" y="150" width="32" height="44" rx="3"/>
+  </g>
+  <g font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12" font-weight="700" fill="#23292F" text-anchor="middle">
+    <text x="88" y="168">審計</text><text x="88" y="184">簽證</text>
+    <text x="140" y="168">稅務</text><text x="140" y="184">申報</text>
+    <text x="192" y="168">公司</text><text x="192" y="184">登記</text>
+    <text x="244" y="168">委外</text><text x="244" y="184">帳務</text>
+    <text x="296" y="168">境外</text><text x="296" y="184">公司</text>
+  </g>
+  <g fill="#FFFEFB" opacity=".55"><circle cx="88" cy="218" r="6"/><circle cx="140" cy="218" r="6"/><circle cx="192" cy="218" r="6"/><circle cx="296" cy="218" r="6"/></g>
+  <circle cx="244" cy="218" r="6" fill="#23292F" opacity=".25"/>
+
+  <!-- top shelf: document boxes -->
+  <g filter="url(#sh)">
+    <rect x="66" y="30" width="118" height="66" rx="4" fill="#FFFEFB"/>
+    <rect x="194" y="40" width="118" height="56" rx="4" fill="#FFFEFB"/>
+    <rect x="322" y="48" width="96" height="48" rx="4" fill="#E60012"/>
+  </g>
+  <g fill="#C9BFAE"><rect x="100" y="54" width="50" height="16" rx="3"/><rect x="228" y="60" width="50" height="16" rx="3"/></g>
+  <g font-family="IBM Plex Mono, monospace" font-size="11" fill="#23292F" text-anchor="middle">
+    <text x="125" y="88">113</text><text x="253" y="88">114</text>
+  </g>
+  <text x="370" y="78" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#FFFFFF">115</text>
+
+  <!-- bottom: desk items -->
+  <g filter="url(#sh)">
+    <rect x="70" y="300" width="160" height="76" rx="4" fill="#FFFEFB"/>
+    <rect x="84" y="286" width="160" height="76" rx="4" fill="#FBF8F1" transform="rotate(-4 164 324)"/>
+  </g>
+  <g stroke="#DCD2BF" stroke-width="2" stroke-linecap="round"><path d="M100 312 H206 M100 326 H190 M100 340 H200"/></g>
+  <!-- stamp pad + seal -->
+  <rect x="262" y="344" width="70" height="32" rx="6" fill="#23292F" filter="url(#sh)"/>
+  <rect x="270" y="350" width="54" height="20" rx="4" fill="#B8000E"/>
+  <!-- plant -->
+  <path d="M430 376 L420 316 H492 L482 376 Z" fill="#C9BFAE"/>
+  <g fill="#4F6B55">
+    <path d="M456 316 C440 280 420 270 404 262 C424 256 452 270 458 314 Z"/>
+    <path d="M458 316 C470 272 492 258 516 254 C502 272 480 286 460 316 Z"/>
+    <path d="M457 316 C452 270 458 240 470 216 C478 246 470 286 459 316 Z"/>
+  </g>
+</svg>

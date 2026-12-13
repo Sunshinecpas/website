@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="帳簿、計算機與統一發票">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E2D8C6" stroke-width="1"/></pattern>
+    <filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#3A2F20" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="600" height="420" rx="18" fill="#EFE8DA"/>
+  <rect width="600" height="420" rx="18" fill="url(#grid)"/>
+
+  <!-- ledger -->
+  <g filter="url(#sh)">
+    <path d="M58 92 L300 80 L300 352 L58 364 Z" fill="#FFFEFB"/>
+    <path d="M300 80 L522 92 L522 364 L300 352 Z" fill="#FBF8F1"/>
+    <path d="M300 80 V352" stroke="#D8CDB8" stroke-width="2"/>
+  </g>
+  <g font-family="Noto Sans TC, Microsoft JhengHei, sans-serif" fill="#23292F">
+    <text x="80" y="124" font-size="15" font-weight="700">損益表</text>
+    <text x="232" y="124" font-size="11" fill="#8A8F93" font-family="IBM Plex Mono, monospace">115 年度</text>
+    <path d="M80 136 H282" stroke="#E60012" stroke-width="2"/>
+    <g font-size="12">
+      <text x="80" y="162">營業收入</text><text x="282" y="162" text-anchor="end" font-family="IBM Plex Mono, monospace">12,840,500</text>
+      <text x="80" y="190">營業成本</text><text x="282" y="190" text-anchor="end" font-family="IBM Plex Mono, monospace">(7,315,200)</text>
+      <text x="80" y="218">營業費用</text><text x="282" y="218" text-anchor="end" font-family="IBM Plex Mono, monospace">(3,106,800)</text>
+      <text x="80" y="246">營業外收支</text><text x="282" y="246" text-anchor="end" font-family="IBM Plex Mono, monospace">86,300</text>
+    </g>
+    <path d="M186 260 H282" stroke="#23292F" stroke-width="1.2"/>
+    <text x="80" y="284" font-size="12" font-weight="700">稅前淨利</text>
+    <text x="282" y="284" font-size="12" font-weight="700" text-anchor="end" font-family="IBM Plex Mono, monospace">2,504,800</text>
+    <path d="M186 292 H282 M186 296 H282" stroke="#23292F" stroke-width="1"/>
+  </g>
+  <g stroke="#E9E1D2" stroke-width="1">
+    <path d="M322 130 H500 M322 156 H500 M322 182 H500 M322 208 H500 M322 234 H500 M322 260 H500 M322 286 H500 M322 312 H500"/>
+    <path d="M430 116 V326" stroke="#F2C7C9"/>
+  </g>
+  <g fill="#C9BFAE">
+    <rect x="326" y="120" width="70" height="6" rx="3"/><rect x="448" y="120" width="44" height="6" rx="3"/>
+    <rect x="326" y="146" width="88" height="6" rx="3"/><rect x="456" y="146" width="36" height="6" rx="3"/>
+    <rect x="326" y="172" width="60" height="6" rx="3"/><rect x="440" y="172" width="52" height="6" rx="3"/>
+    <rect x="326" y="198" width="80" height="6" rx="3"/><rect x="452" y="198" width="40" height="6" rx="3"/>
+  </g>
+
+  <!-- invoice -->
+  <g transform="translate(-30 96) scale(.85) rotate(-8 170 300)" filter="url(#sh)">
+    <path d="M106 236 H236 V372 l-10 8 -10 -8 -10 8 -10 -8 -10 8 -10 -8 -10 8 -10 -8 -10 8 -10 -8 -10 8 -10 -8 Z" fill="#FFFEFB"/>
+    <rect x="106" y="236" width="130" height="30" fill="#E60012"/>
+    <text x="171" y="256" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF" font-family="Noto Serif TC, PMingLiU, serif">統一發票</text>
+    <g font-family="IBM Plex Mono, monospace" font-size="10" fill="#23292F">
+      <text x="118" y="286">AB-12345678</text>
+      <text x="118" y="306">銷售額</text><text x="224" y="306" text-anchor="end">48,000</text>
+      <text x="118" y="324">營業稅</text><text x="224" y="324" text-anchor="end">2,400</text>
+      <text x="118" y="344" font-weight="700">總計</text><text x="224" y="344" text-anchor="end" font-weight="700">50,400</text>
+    </g>
+    <path d="M118 332 H224" stroke="#23292F" stroke-width=".8"/>
+  </g>
+
+  <!-- calculator -->
+  <g transform="rotate(7 468 292)" filter="url(#sh)">
+    <rect x="404" y="196" width="130" height="182" rx="14" fill="#23292F"/>
+    <rect x="418" y="212" width="102" height="38" rx="5" fill="#C9D4C6"/>
+    <text x="512" y="238" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="17" fill="#23292F">2,504,800</text>
+    <g fill="#3B434B">
+      <rect x="418" y="262" width="20" height="18" rx="4"/><rect x="445" y="262" width="20" height="18" rx="4"/><rect x="472" y="262" width="20" height="18" rx="4"/>
+      <rect x="418" y="288" width="20" height="18" rx="4"/><rect x="445" y="288" width="20" height="18" rx="4"/><rect x="472" y="288" width="20" height="18" rx="4"/>
+      <rect x="418" y="314" width="20" height="18" rx="4"/><rect x="445" y="314" width="20" height="18" rx="4"/><rect x="472" y="314" width="20" height="18" rx="4"/>
+      <rect x="418" y="340" width="47" height="18" rx="4"/><rect x="472" y="340" width="20" height="18" rx="4"/>
+    </g>
+    <rect x="499" y="262" width="21" height="44" rx="4" fill="#E60012"/>
+    <rect x="499" y="314" width="21" height="44" rx="4" fill="#5A636B"/>
+  </g>
+
+  <!-- pen -->
+  <g transform="rotate(-32 300 380)">
+    <rect x="236" y="372" width="150" height="11" rx="5.5" fill="#23292F"/>
+    <path d="M386 372 l20 5.5 -20 5.5 z" fill="#C9BFAE"/>
+    <rect x="252" y="372" width="6" height="11" fill="#E60012"/>
+  </g>
+</svg>
